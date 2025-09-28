@@ -1,0 +1,2 @@
+# STM32_Learning_Content
+一个初学者对STM32的初步学习中的过程，经验，问题等等的内容。使用STM32F407开发板在VScode上的磕磕绊绊与冒险故事
